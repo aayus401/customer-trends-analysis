@@ -119,7 +119,7 @@ CSV	Raw data source
 🚀 How to Run This Project
 Step 1: Clone the Repository
 ```bash
-git clone https://github.com/Nishant9034/customer-trends-analysis.git
+git clone https://github.com/aayus401/customer-trends-analysis.git
 cd customer-trends-analysis
 ```
 Step 2: Run the Python Notebook
@@ -132,4 +132,3 @@ Step 4: Open Power BI Dashboard
 Open `customer_behavior_dashboard.pbix` in Power BI Desktop
 Connect to your PostgreSQL database if needed
 ---
-📧 Feel free to connect with me on [LinkedIn](https://www.linkedin.com/in/nishant-kumar-786872292)
